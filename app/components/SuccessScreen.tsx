@@ -32,7 +32,7 @@ export function SuccessScreen() {
           I&apos;ve set up a little dinner date for us can&apos;t wait to see you. 🍽️✨
         </p>
         <p className="text-center text-base text-rose-600 dark:text-rose-400">
-          Dress up a bit wear something nice 👗👠
+          Dress up a bit and wear something nice 👗👠
         </p>
         <div className="w-full space-y-2 rounded-xl bg-rose-50/80 px-4 py-3 dark:bg-rose-950/30">
           <p className="text-center text-sm font-medium text-rose-800 dark:text-rose-200">
