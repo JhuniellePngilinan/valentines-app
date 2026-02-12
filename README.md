@@ -1,5 +1,10 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+**Valentine app:** Sliding puzzle (6×6) using your photo → “Will you be my Valentine’s?” with YES and a runaway NO button.
+
+- **Puzzle image:** Put your couple photo in `public/puzzle-image.png` (or `.jpg`). The app will slice it into a 6×6 grid.
+- **Lottie background:** `public/Hearts Lottie Animation.lottie` is used as the full-screen background.
+
 ## Getting Started
 
 First, run the development server:
